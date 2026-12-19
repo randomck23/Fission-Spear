@@ -1,0 +1,117 @@
+{
+  "replacement_rules": [
+    {
+      "type": "group",
+      "name": "Model",
+      "expanded": true,
+      "children": [
+        {
+          "name": "Tip Replace",
+          "replace_ids": [
+            79215628363676
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://github.com/randomck23/Fission-Spear/raw/refs/heads/main/cyber%20spear%20tip.obj"
+        },
+        {
+          "name": "Body Replace",
+          "replace_ids": [
+            106702607873813
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://github.com/randomck23/Fission-Spear/raw/refs/heads/main/cyber%20spear%20body.obj"
+        },
+        {
+          "name": "Hide Extras",
+          "replace_ids": [
+            87127434278076,
+            76859780801582
+          ],
+          "mode": "id",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "name": "Sound",
+      "expanded": true,
+      "children": [
+        {
+          "name": "Attack1 Replace",
+          "replace_ids": [
+            117634080761694
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://github.com/randomck23/Fission-Spear/raw/refs/heads/main/fission%20stab.mp3"
+        },
+        {
+          "name": "Attack2 Replace",
+          "replace_ids": [
+            119713534712313
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://github.com/randomck23/Fission-Spear/raw/refs/heads/main/fission%20stab2.mp3"
+        },
+        {
+          "name": "Attack3 Replace",
+          "replace_ids": [
+            105025971160103
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://github.com/randomck23/Fission-Spear/raw/refs/heads/main/fission%20stab3.mp3"
+        },
+        {
+          "name": "Thud2 Replace",
+          "replace_ids": [
+            86096630213185
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://github.com/randomck23/Fission-Spear/raw/refs/heads/main/sword_hit_char2.wav"
+        },
+        {
+          "name": "Throw1/Throw3 Replace",
+          "replace_ids": [
+            111073083700270,
+            132703068792668
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://github.com/randomck23/Fission-Spear/raw/refs/heads/main/enegy_sword_lunge_cloth1.wav"
+        },
+        {
+          "name": "Throw2 Replace",
+          "replace_ids": [
+            94924686270578
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://github.com/randomck23/Fission-Spear/raw/refs/heads/main/enegy_sword_lunge_cloth2.wav"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "name": "Icon",
+      "expanded": true,
+      "children": [
+        {
+          "name": "Icon Replace",
+          "replace_ids": [
+            122801133017271,
+            111446720428762
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://github.com/randomck23/Fission-Spear/blob/main/fission%20spear%20thumbnail.png?raw=true"
+        }
+      ]
+    }
+  ]
+}
